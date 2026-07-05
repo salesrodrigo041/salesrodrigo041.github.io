@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodrigo Sales e Souza | Landing Page</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1c2420;
+  background-color: #f3efe4;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #16342b;
+  color: #f3efe4;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #c9a24b;
+  margin-bottom: 15px;
+}
+
+header h1 {
+  margin: 10px 0 5px 0;
+}
+
+header p {
+  color: #c9a24b;
+  margin: 0 0 15px 0;
+}
+
+nav a {
+  color: #f3efe4;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #16342b;
+  border-bottom: 2px solid #c9a24b;
+  padding-bottom: 5px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+article {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+article h3 {
+  color: #16342b;
+  margin-top: 0;
+}
+
+aside {
+  background-color: #ece6d4;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside a {
+  color: #16342b;
+  font-weight: bold;
+}
+
+footer {
+  background-color: #16342b;
+  color: #f3efe4;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: #c9a24b;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="data:image/jpeg;base64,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" alt="Foto de perfil de Rodrigo, estudante de ADS em busca de oportunidade em TI" class="foto-perfil">
+  <h1>Rodrigo Sales e Souza</h1>
+  <p>Futuro dev, aprendendo na prática todo dia.</p>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#extras">Extras</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>
+      Tenho 25 anos, moro em Colombo (PR) e estou no 6° período de
+      Análise e Desenvolvimento de Sistemas na Unicesumar. Atuei na área
+      de negociador de Cobrança mas não me adaptei. Hoje estou buscando
+      minha primeira oportunidade CLT em tecnologia, com foco em
+      desenvolvimento de sistemas.
+    </p>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <ul>
+      <li>HTML5 semântico</li>
+      <li>CSS3 e layout responsivo</li>
+      <li>Lógica de programação</li>
+      <li>Fundamentos de arquitetura de computadores</li>
+      <li>Suporte técnico e atendimento</li>
+      <li>Pacotes office</li>
+      <li>Sistemas</li>
+    </ul>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+
+    <article>
+      <h3>Landing Page Pessoal</h3>
+      <p>
+        Página construída em HTML semântico e CSS puro, sem frameworks,
+        com foco em responsividade — o próprio projeto que você está vendo
+        agora, desenvolvido como parte da minha formação em ADS.
+      </p>
+    </article>
+
+    <article>
+      <h3>Lista de Tarefas (To-Do List)</h3>
+      <p>
+        Aplicação simples para adicionar, marcar como concluída e remover
+        tarefas, praticando lógica de programação, manipulação de listas
+        e estrutura básica de um projeto de desenvolvimento de sistemas.
+      </p>
+    </article>
+
+  </section>
+
+  <aside id="extras">
+    <h2>Extras</h2>
+    <p>
+      Meu hobby favorito é o futebol — sou torcedor do Coritiba e jogo
+      futebol com os amigos. Nas horas vagas, também curto jogos online.
+    </p>
+    <ul>
+      <li><a href="https://www.instagram.com/odgsales" target="_blank">Instagram</a></li>
+      <li><a href="https://www.linkedin.com/in/rodrigo-sales-e-souza-" target="_blank">LinkedIn</a></li>
+      <li><a href="#" target="_blank">GitHub</a></li>
+    </ul>
+  </aside>
+
+</main>
+
+<footer>
+  <p>Contato: <a href="mailto:salesrodrigo2026@gmail.com">salesrodrigo2026@gmail.com</a></p>
+  <p>WhatsApp: <a href="https://wa.me/5541996833643" target="_blank">(41) 99683-3643</a></p>
+  <p>&copy; 2026 Rodrigo Sales e Souza</p>
+</footer>
+
+</body>
+</html>
